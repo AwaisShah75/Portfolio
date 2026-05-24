@@ -1,0 +1,6 @@
+# Ignore all PNG and MD files
+*.png
+*.md
+
+# BUT explicitly allow the profile image so it doesn't break the website
+!Gemini_Generated_Image_4ea7qe4ea7qe4ea7.png
